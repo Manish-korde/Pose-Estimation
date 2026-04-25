@@ -1,0 +1,25 @@
+# Dataset
+dataset/
+*.zip
+*.tar
+*.gz
+
+# Training Results
+results/
+runs/
+
+# Weights
+*.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
