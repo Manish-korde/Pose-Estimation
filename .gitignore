@@ -1,25 +1,27 @@
-# Dataset
+# Dataset (Too large for Git)
 dataset/
 *.zip
 *.tar
 *.gz
 
-# Training Results
-results/
-runs/
+# Submission Meta (As requested)
+submission_details.md
 
 # Weights
+# Ignore all weights by default...
 *.pt
 *.onnx
 *.engine
+# ...but allow the final trained model in the models folder
+!models/*.pt
 
-# Python
+# Python Artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 venv/
 .env
 
-# OS
+# OS Files
 .DS_Store
 Thumbs.db
