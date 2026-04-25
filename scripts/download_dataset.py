@@ -10,8 +10,9 @@ def download_dataset():
         return
 
     rf = Roboflow(api_key=ROBOFLOW_API_KEY)
-    project = rf.workspace("yoga-pose-detection").project("yoga-pose-estimation")
-    version = project.version(1)
+    # New Dataset: Tennis Pose Estimation
+    project = rf.workspace("degree-n9l9m").project("tennis-pose-estimation-erpft")
+    version = project.version(2) 
     
     # Download in YOLO v8 format to the 'dataset' folder
     dataset = version.download("yolov8", location="dataset")
